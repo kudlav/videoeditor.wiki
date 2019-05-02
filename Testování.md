@@ -15,3 +15,13 @@ CI (Continous integration) - build server nad všemi commity spouští testy a v
 \item označí build jako splňující testy nebo jako nevyhovující v případě, že selže jeden z předchozích bodů
 \item v případě, že build neprochází testy, upozorní vývojáře, který danou změnu provedl
 \end{enumerate}
+
+\subsection{Cíl testování}
+\begin{itemize}
+\item testování modelu
+\item testování stavu aplikace
+\item test vykreslování
+\item testování DOM událostí
+\item akceptační testy
+\end{itemize}
+\cite{Mastering_TypeScript}
